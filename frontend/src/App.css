@@ -1,0 +1,222 @@
+.deploy-container {
+  max-width: 1350px;
+  margin: 0 auto;
+  padding: 24px 20px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Header */
+.deploy-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #1e293b;
+  padding-bottom: 16px;
+}
+
+.deploy-header h1 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #38bdf8;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.deploy-subtitle {
+  font-size: 0.85rem;
+  color: #94a3b8;
+  margin-top: 4px;
+}
+
+.engine-pill {
+  background: #0f172a;
+  border: 1px solid #0284c7;
+  color: #38bdf8;
+  font-size: 0.75rem;
+  font-family: monospace;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 9999px;
+}
+
+/* Control & Config Deck */
+.config-bar {
+  background: #0f172a;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.config-inputs {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.input-group label {
+  font-size: 0.72rem;
+  color: #94a3b8;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.input-group input {
+  background: #1e293b;
+  border: 1px solid #334155;
+  color: #f8fafc;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  width: 110px;
+  font-weight: 600;
+}
+
+.btn-optimize {
+  background: #0284c7;
+  color: #ffffff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-optimize:hover {
+  background: #0369a1;
+}
+
+.btn-optimize:disabled {
+  background: #475569;
+  cursor: not-allowed;
+}
+
+/* Section Layout */
+.section-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 12px;
+}
+
+/* Memory & Size Grid */
+.compression-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.compression-card {
+  background: #0f172a;
+  border: 1px solid #1e293b;
+  border-radius: 10px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  position: relative;
+}
+
+.compression-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+}
+
+.compression-card.pt::before { background: #f43f5e; }
+.compression-card.onnx::before { background: #38bdf8; }
+.compression-card.int8::before { background: #10b981; }
+.compression-card.ratio::before { background: #a855f7; }
+
+.comp-label {
+  font-size: 0.72rem;
+  color: #94a3b8;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.comp-val {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #f8fafc;
+}
+
+.comp-sub {
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+/* Benchmark Comparison Table */
+.benchmark-panel {
+  background: #0f172a;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.benchmark-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  text-align: left;
+}
+
+.benchmark-table th {
+  background: #111827;
+  color: #94a3b8;
+  font-weight: 700;
+  padding: 12px 16px;
+  border-bottom: 1px solid #1e293b;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+}
+
+.benchmark-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #1e293b;
+  color: #e2e8f0;
+  font-family: monospace;
+}
+
+.runtime-badge {
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  display: inline-block;
+}
+
+.runtime-badge.pt { background: #3b111e; color: #fb7185; border: 1px solid #f43f5e; }
+.runtime-badge.onnx { background: #082f49; color: #38bdf8; border: 1px solid #0284c7; }
+.runtime-badge.int8 { background: #064e3b; color: #34d399; border: 1px solid #10b981; }
+
+.speedup-tag {
+  color: #34d399;
+  font-weight: 800;
+  background: #064e3b/40;
+  padding: 2px 8px;
+  border-radius: 4px;
+  border: 1px solid #059669;
+}

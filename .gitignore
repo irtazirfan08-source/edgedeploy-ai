@@ -1,0 +1,13 @@
+# Python & Virtual Env
+backend/venv/
+backend/__pycache__/
+backend/src/__pycache__/
+backend/artifacts/
+*.pyc
+*.pt
+*.onnx
+
+# Node & Build Outputs
+frontend/node_modules/
+frontend/dist/
+.DS_Store
